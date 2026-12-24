@@ -1,8 +1,5 @@
 # 内容: ProxyMedia (无法转换为 MRS 的其它规则, 如 DOMAIN-KEYWORD / GEOSITE / PROCESS-NAME / URL-REGEX 等)
-# 数量: 28 条
-DOMAIN-KEYWORD,anthropic
-DOMAIN-KEYWORD,claude
-DOMAIN-KEYWORD,openai
+# 数量: 25 条
 DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-KEYWORD,avoddashs
 URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/

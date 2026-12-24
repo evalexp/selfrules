@@ -1,0 +1,9 @@
+# 内容：国模
+# deepseek
+DOMAIN-SUFFIX,deepseek.com
+# Kimi
+DOMAIN-SUFFIX,moonshot.cn
+# GLM
+DOMAIN-SUFFIX,bigmodel.cn
+# MiniMax
+DOMAIN-SUFFIX,minimax.cn
